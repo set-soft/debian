@@ -58,10 +58,10 @@ Description: Configurable BoM generation tool for KiCad
  The script can be used from the command line or as a KiCad BoM generator.
 
 Package: kibot
-Version: 1.9.0-1
+Version: 1.9.1-1
 Architecture: all
 Maintainer: Salvador Eduardo Tropea <salvador@inti.gob.ar>
-Installed-Size: 7725
+Installed-Size: 7799
 Depends: kiauto, python3-colorama, python3-lark (>= 0.10.0), python3-markdown2, python3-qrcodegen, python3-requests, python3-xlsxwriter, python3-yaml, python3:any (>= 3.6~), kicad (>= 5.1.6) | kicad-nightly, python3-wxgtk4.0, python3-xvfbwrapper
 Recommends: kibom.inti-cmnb (>= 1.8.0), kicost (>= 1.1.8), interactivehtmlbom.inti-cmnb (>= 2.4.1), imagemagick, librsvg2-bin, rar, ghostscript, python3-lxml, python3-mistune, kikit
 Suggests: pandoc, texlive-latex-base, texlive-latex-recommended, git, poppler-utils, kidiff, python3-numpy
@@ -69,11 +69,11 @@ Multi-Arch: foreign
 Homepage: https://github.com/INTI-CMNB/KiBot
 Priority: optional
 Section: electronics
-Filename: pool/main/k/kibot/kibot_1.9.0-1_all.deb
-Size: 1276192
-SHA256: 85633b30ebdb213562f5b8ad224972b18fb039d30eee3a2a02e5c6ed3938e8f9
-SHA1: 0333912c92b63a916c323a002de631bb8c6cbc3d
-MD5sum: 0d4143600919bb03c6e1ccf7f2a68c64
+Filename: pool/main/k/kibot/kibot_1.9.1-1_all.deb
+Size: 1292520
+SHA256: 60d82ac338bc704045a7b1126afa3b267f66bce4ddf4cf81156c70e700d96cc6
+SHA1: 3d967c9abc7c0d55eaf87314fd5a0bee043799f8
+MD5sum: ffba636051dbe9e58c612f8948998870
 Description: KiCad Bot
  KiBot is a program which helps you to automate the generation of KiCad
  output documents easily, repeatable, and most of all, scriptably.
@@ -162,20 +162,20 @@ Description: Digi-Key API plug-in for KiCost
  This package adds native support for Digi-Key to KiCost.
 
 Package: kicost-digikey-api-v4
-Version: 0.1.5-1
+Version: 0.1.6-1
 Architecture: all
 Maintainer: Salvador E. Tropea <stropea@inti.gob.ar>
-Installed-Size: 714
+Installed-Size: 715
 Depends: python3-certifi, python3-dateutil, python3-inflection, python3-openssl, python3-pkg-resources, python3-requests, python3-six, python3-tldextract, python3-urllib3, python3:any (>= 3.7~)
 Multi-Arch: foreign
 Homepage: https://github.com/set-soft/kicost-digikey-api-v4/
 Priority: optional
 Section: electronics
-Filename: pool/main/k/kicost-digikey-api-v4/kicost-digikey-api-v4_0.1.5-1_all.deb
-Size: 65168
-SHA256: b3a27dff6e4b9c43f1c74f4adc7670cf9ce5ecc2ed8e7c8dbd93947b31da4083
-SHA1: b708660f1f539156657252c1baedc0634c7b1ae5
-MD5sum: 958e96b2e7e64bd9910c37acfeb65da8
+Filename: pool/main/k/kicost-digikey-api-v4/kicost-digikey-api-v4_0.1.6-1_all.deb
+Size: 65684
+SHA256: b7a653865e948808413db9c2b1f5196097e0ec9db002adb4bccca896101fdc33
+SHA1: e12a31f4eb0c3519e25e38b713a4d2a8b32713c6
+MD5sum: 482b7ab0c043ffc09ea468f80ac933a5
 Description: Digi-Key V4 API plug-in for KiCost
  This package adds native support for Digi-Key to KiCost.
 
