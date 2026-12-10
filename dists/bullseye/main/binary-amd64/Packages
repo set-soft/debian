@@ -39,7 +39,7 @@ Description: KiCad automation scripts
  generate the netlist and the BoM.
 
 Package: kibom.inti-cmnb
-Version: 1.9.1-2
+Version: 1.9.1-3
 Architecture: all
 Maintainer: Salvador Eduardo Tropea <salvador@inti.gob.ar>
 Installed-Size: 137
@@ -48,11 +48,11 @@ Multi-Arch: foreign
 Homepage: https://github.com/INTI-CMNB/KiBoM
 Priority: optional
 Section: electronics
-Filename: pool/main/k/kibom.inti-cmnb/kibom.inti-cmnb_1.9.1-2_all.deb
-Size: 35216
-SHA256: 9a196b75f4846332cdc69e5c62e10b073c5d281162646fc58a01202d063d4cf8
-SHA1: 0a4c68d7412fa91c45d127818c5f375c02c646d8
-MD5sum: 41a4bf485c0105774f0d95a3c997d538
+Filename: pool/main/k/kibom.inti-cmnb/kibom.inti-cmnb_1.9.1-3_all.deb
+Size: 35624
+SHA256: 5d82afe702adbeb936dda0ba4503fb257c137dd88e51c92277507df0aee72f6e
+SHA1: f08439a3c9386890032356ca2f4479def2cc8ea1
+MD5sum: 1aaf8b92a1f25472c003ad4331ebc069
 Description: Configurable BoM generation tool for KiCad
  Can generate CSV, HTML, XML and XLSX Bill of Materials for KiCad projects.
  The script can be used from the command line or as a KiCad BoM generator.

@@ -1,19 +1,19 @@
 Origin: set-soft.github.io/debian
 Label: kibot
 Codename: bullseye
-Date: Thu, 05 Nov 2026 12:50:19 UTC
+Date: Thu, 10 Dec 2026 16:21:06 UTC
 Architectures: amd64
 Components: main
 Description: KiBot Debian repo
 MD5Sum:
- 03fc83d564be1694a8a0c3b478021c87 16143 main/binary-amd64/Packages
- 78859274fa45f16acd641457d19db5ca 5445 main/binary-amd64/Packages.gz
+ b564fe1f2b7a71cdd279822056566cc7 16143 main/binary-amd64/Packages
+ 3e54d4fb325f10c7d6a922cd333e1ce0 5442 main/binary-amd64/Packages.gz
  02d81d2c6b20c32d5632ece24ef01f59 114 main/binary-amd64/Release
 SHA1:
- 0f3e104ef93d0ada155e4020113ca7cd40ebbbb9 16143 main/binary-amd64/Packages
- da2241134e12bd0cae5dc180f0a8f2c0de1090bd 5445 main/binary-amd64/Packages.gz
+ dc846f3b34cea140f49f4555899a0f8f5b772dbf 16143 main/binary-amd64/Packages
+ 2d44a130575e9b361dd04a47a1583a3080e7ab85 5442 main/binary-amd64/Packages.gz
  ef221419883ef2e6bf4e2f9516eab5f8530be9ee 114 main/binary-amd64/Release
 SHA256:
- 089d3f1d6ff79864cfd5c065df3ce6ee8800ba5d21a442957a48c725b7ae5833 16143 main/binary-amd64/Packages
- 44b691d33de6ceb91249ea1a01b36588b13027eef34f64fef1842dc3e6ca1614 5445 main/binary-amd64/Packages.gz
+ 0f7c08623617dd898630623edcd94ec77108a2a49f1adb6d8a6e0fe697084e62 16143 main/binary-amd64/Packages
+ 8b8694e88b1ef5e1506b43ace5109fb91fddfcca9e7f61864fd73ac9bc8f1bce 5442 main/binary-amd64/Packages.gz
  a7d5927b02c9e0adc32ab07463fb4d70071c755f409ea845d02f84a49590cdf6 114 main/binary-amd64/Release
