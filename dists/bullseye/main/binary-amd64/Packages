@@ -1,18 +1,18 @@
 Package: interactivehtmlbom.inti-cmnb
-Version: 2.11.2-1
+Version: 2.13.0-1
 Architecture: all
 Maintainer: Salvador Eduardo Tropea <salvador@inti.gob.ar>
-Installed-Size: 973
+Installed-Size: 1000
 Depends: python3:any (>= 3.2~), kicad (>= 5.1.0) | kicad-nightly, python3-wxgtk4.0
 Multi-Arch: foreign
 Homepage: https://github.com/INTI-CMNB/InteractiveHtmlBom
 Priority: optional
 Section: electronics
-Filename: pool/main/i/interactivehtmlbom.inti-cmnb/interactivehtmlbom.inti-cmnb_2.11.2-1_all.deb
-Size: 124472
-SHA256: 9bfc4f10f56452a6b1d7cc0c146105624542e3c90c2102e2b44bcde86ad1c45f
-SHA1: bea76f053ec5fcb1a6f2a95f97749c5af97241fa
-MD5sum: 4780e1a5773c5c0d09bb08608f8c4c37
+Filename: pool/main/i/interactivehtmlbom.inti-cmnb/interactivehtmlbom.inti-cmnb_2.13.0-1_all.deb
+Size: 129136
+SHA256: 8c44df3e2f0edefeee03422ceb1694263be443c550c55ac250a4e81cdd8619c8
+SHA1: 9659bdebff7ec67c37e8fbda20cdaf53509177c7
+MD5sum: c2a2cb1088d41598abe7fa501a8101ad
 Description: Interactive HTML BOM plugin for KiCad
  This plugin generates convenient BOM listing with ability to visually
  correlate and easily search for components and their placements on the pcb.
