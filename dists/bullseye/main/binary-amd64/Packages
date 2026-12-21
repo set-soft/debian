@@ -58,10 +58,10 @@ Description: Configurable BoM generation tool for KiCad
  The script can be used from the command line or as a KiCad BoM generator.
 
 Package: kibot
-Version: 1.9.1-1
+Version: 1.9.1-2
 Architecture: all
 Maintainer: Salvador Eduardo Tropea <salvador@inti.gob.ar>
-Installed-Size: 7799
+Installed-Size: 7800
 Depends: kiauto, python3-colorama, python3-lark (>= 0.10.0), python3-markdown2, python3-qrcodegen, python3-requests, python3-xlsxwriter, python3-yaml, python3:any (>= 3.6~), kicad (>= 5.1.6) | kicad-nightly, python3-wxgtk4.0, python3-xvfbwrapper
 Recommends: kibom.inti-cmnb (>= 1.8.0), kicost (>= 1.1.8), interactivehtmlbom.inti-cmnb (>= 2.4.1), imagemagick, librsvg2-bin, rar, ghostscript, python3-lxml, python3-mistune, kikit
 Suggests: pandoc, texlive-latex-base, texlive-latex-recommended, git, poppler-utils, kidiff, python3-numpy
@@ -69,11 +69,11 @@ Multi-Arch: foreign
 Homepage: https://github.com/INTI-CMNB/KiBot
 Priority: optional
 Section: electronics
-Filename: pool/main/k/kibot/kibot_1.9.1-1_all.deb
-Size: 1292520
-SHA256: 60d82ac338bc704045a7b1126afa3b267f66bce4ddf4cf81156c70e700d96cc6
-SHA1: 3d967c9abc7c0d55eaf87314fd5a0bee043799f8
-MD5sum: ffba636051dbe9e58c612f8948998870
+Filename: pool/main/k/kibot/kibot_1.9.1-2_all.deb
+Size: 1292788
+SHA256: 751d21ec3f04f202737b212372d8f287780b6d603ee1ebec30db10b8c1a383d4
+SHA1: cf6c239624c473b67452a55f5b9f1efa5c3f6f35
+MD5sum: 030b38ad65a60e78545c52c7061c103c
 Description: KiCad Bot
  KiBot is a program which helps you to automate the generation of KiCad
  output documents easily, repeatable, and most of all, scriptably.

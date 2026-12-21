@@ -4,35 +4,35 @@ Hash: SHA512
 Origin: set-soft.github.io/debian
 Label: kibot
 Codename: bullseye
-Date: Mon, 21 Dec 2026 11:29:08 UTC
+Date: Mon, 21 Dec 2026 12:50:12 UTC
 Architectures: amd64
 Components: main
 Description: KiBot Debian repo
 MD5Sum:
- 3c3714bbee65745243222d7624f18118 16144 main/binary-amd64/Packages
- dcfcc510165a430990cb9543c9414462 5436 main/binary-amd64/Packages.gz
+ 8f90c41e6a3e4450ab0828b728952e95 16144 main/binary-amd64/Packages
+ 0535fb1289a99cd8b6897cd19a834836 5438 main/binary-amd64/Packages.gz
  02d81d2c6b20c32d5632ece24ef01f59 114 main/binary-amd64/Release
 SHA1:
- 1c02e6284f2151f354b7d3c71116d32777f44e3d 16144 main/binary-amd64/Packages
- c206e71285fb3495b2ecbd7bad0361a21735269d 5436 main/binary-amd64/Packages.gz
+ 434c61f2e7c0724f5a85f30fa5992a53eb4c3331 16144 main/binary-amd64/Packages
+ 77d840375bb3a6ee22fe415a803a511be605b95a 5438 main/binary-amd64/Packages.gz
  ef221419883ef2e6bf4e2f9516eab5f8530be9ee 114 main/binary-amd64/Release
 SHA256:
- 83e361b93a6edfe5ac40c410b554c4c0e2d430784e630e0aac775bee5b879af9 16144 main/binary-amd64/Packages
- 40d90f29fbd99b88da493ea2baee8b6a43f1e79bb0ebdede498692f2f8a2cffa 5436 main/binary-amd64/Packages.gz
+ c1f4b61c952a99f4fbf492f3091959e9e27dc3c04d57329f802354f99fcc4429 16144 main/binary-amd64/Packages
+ a95b70cce798ce2bb884deee5b64534262a6e2295c69829f06b4a35f2a249860 5438 main/binary-amd64/Packages.gz
  a7d5927b02c9e0adc32ab07463fb4d70071c755f409ea845d02f84a49590cdf6 114 main/binary-amd64/Release
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEjviZPKQzlBVeXWzitbo2gssdCOsFAmspDY0ACgkQtbo2gssd
-COsjdQ//c3XQLHrmUOUcDa95UmzHLFHOFJ/Y6SKVC3n0nz0k9455BGrRVrc98hlW
-5he3HedXRTPMKGsHtdVNy1ocrUzHFED35bGpHkLMpjwPYXBmT7y5yzRV/86Eh8ga
-FHAjpgs5Xi7fQ5BLOsWF4PmvEIlvBAn4WPr2GJudvAUaLxHqNLGTsTQL6eiIjip4
-kaCKcmtefqCXyAS+zW23xSO/Jz4cyWtDTJbEhiUrZbYuNj0tITbQYWzxP9Jefdfd
-pTxhq5aQSk2ngj1F7vxppqIH0/vG7toQcIHQszM8hhiU//DrTtLEfm8NwO7iJ3cH
-vMLt1ipP0I70wnP+RGIcQZdzIHcYqfewWPja48OrSNg9Jj55DmcYvGOC9Regz2Mk
-sDL25YEPu+35/jl9kRfQkZ1BhyavT8+xCTSgA4rk3lpTOUh2CtobUyb/6VJZmRFw
-wuIlHx/t40ZMUcbx4TNMsLAo+RT4uOrlK6FnPs0e7zLA8V6aIZLEiM2DCKC0oNCx
-Ac2h4ezFTXDHh5iurhaAsbHtlcWfmf9T1C1dbAvuVVb2BhjMJI29MaL3nUS0uEKo
-rq7GsbEBBmQDJC02iJRoJtO/MTRV5etnq1kTKZAAz4OIDuwfehfo3tGyd5b1jsMr
-EBvUpqoOlmeJuHJPJsB+DuqSCAtCrJW2v/b+15AcGsa43R7E2Rs=
-=G9iJ
+iQIzBAEBCgAdFiEEjviZPKQzlBVeXWzitbo2gssdCOsFAmspIIwACgkQtbo2gssd
+COueNw//crHCJGdi47RSFEr06VhmCWPrKkISFV9V5RL231TbIbfvcRodt8EoCEUk
+eqfSs3EpuHFcyZgE9Q9qrcwoj+3fNkSbngZxZkEaQJ5U845LrI0ER2xx4iB9agvr
+PvQRIPZspqayLcf8QGjNHNLLXtBoL7CbIrUwh9r3iCCbLjLz4MkclrXO0lnw8f7n
+GHiPAJKuDdY6WRCMSF1Hcq2E9x6DB5fq3HAyLFfd0U/LvwEPXTK4/3W8Wx4bByQ3
+npLP1E4oIKzn17SREn45mxVLoDeiXbLkgn0hK420M2xxbHXaMEgvS/9jJMwluZSK
+nO7AAjmnvHKrBp+Sfyu7ZLf5T0tQHJz6NXEOJ9BrqghOBAXNq3xLb3IwHBUyyO+x
+6MB1rQcK53uzHrG/T1oMPhH3DifOYuEDRkOkdp3nEx8ykwe6f2c+c7kwWFUxeEUA
+kUUL7ikQyOAdhwCyrQ1ZesYfd1BcaKqPejjdvf6cD7GXjjSyc5TUWzuZhmjBkIAa
+piCNo4dmFZesaDStDOlDRRTKM8KTAo/lPeCH1nHBENwnhvrQkGAw8hlV8nxl/Q+g
+/Gf/MLzmM2x1XOnxk+OM6d3h1TgGGiknmare/eaXltlyjiXUBtMWzZ4Fd/nDWB/f
+jJELU6x8sQXXBR7n2w4hAVcSxjjkpdVOOfHeRw3ihDTcFcEEoxM=
+=ItvI
 -----END PGP SIGNATURE-----
